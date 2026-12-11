@@ -61,7 +61,7 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/gepheum/skir-swift-client.git", from: "1.0.12"),
+    .package(url: "https://github.com/gepheum/skir-swift-client.git", from: "1.0.13"),
     .package(url: "https://github.com/apple/swift-nio.git", from: "2.70.0"),
     .package(url: "https://github.com/apple/swift-nio-http2.git", from: "1.34.0"),
     .package(url: "https://github.com/apple/swift-nio-ssl.git", from: "2.27.0"),
